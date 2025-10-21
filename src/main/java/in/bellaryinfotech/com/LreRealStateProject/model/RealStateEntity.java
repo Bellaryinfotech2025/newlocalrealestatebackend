@@ -2,6 +2,7 @@ package in.bellaryinfotech.com.LreRealStateProject.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.validation.constraints.Positive;
 import lombok.*;
 
 @Entity
@@ -16,12 +17,15 @@ public class RealStateEntity {
 
     private String title;
 
+    @Positive(message="price should be positive")
     private double price;
 
     private String features;
 
+    @Positive(message="areaincents should be positive")
     private double areaincents;
 
+    @Positive(message="arealinsqrt should be positive")
     private double arealinsqrt;
 
     private String city;
