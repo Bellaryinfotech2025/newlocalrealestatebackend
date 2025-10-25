@@ -1,0 +1,233 @@
+/* --- General Layout --- */
+.footer {
+    background: radial-gradient(circle at top left, #020b14, #021019, #000000);
+    color: #e6f7ff;
+    padding: 60px 25px 15px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(0, 255, 255, 0.15), transparent 60%);
+    z-index: 0;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Brand Section --- */
+.footer-brand {
+    text-align: center;
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-globe {
+    font-size: 70px;
+    color: #00ffff;
+    animation: spin 10s linear infinite;
+    filter: drop-shadow(0 0 10px #00e6e6);
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.footer-title {
+    color: #00ffff;
+    font-size: 2.4rem;
+    margin-top: 10px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #00e6e6;
+}
+
+.footer-subtitle {
+    font-size: 0.95rem;
+    color: #b3eaff;
+    margin-top: 5px;
+}
+
+/* --- Social Section --- */
+.footer-social {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-heading {
+    color: #00ffff;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-shadow: 0 0 6px #00ffff;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-icons a {
+    color: #e6f7ff;
+    font-size: 1.7rem;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 0 3px #00e6e6);
+}
+
+.footer-icons a:hover {
+    transform: scale(1.2);
+    color: #00ffff;
+    filter: drop-shadow(0 0 10px #00ffff);
+}
+
+/* --- Contact Section --- */
+.footer-contact {
+    flex: 1;
+    min-width: 250px;
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.contact-icon {
+    color: #00ffff;
+    margin-right: 10px;
+    font-size: 1.3rem;
+    filter: drop-shadow(0 0 5px #00e6e6);
+}
+
+.contact-link {
+    color: #e6f7ff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #00ffff;
+    text-shadow: 0 0 8px #00ffff;
+}
+
+/* --- Footer Bottom --- */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 40px;
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #aeefff;
+    letter-spacing: 0.5px;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- BellaryInfotech Section --- */
+.footer-powered {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+}
+
+.powered-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.powered-link:hover {
+    opacity: 0.8;
+}
+
+.bellary-logo {
+    width: 30px;
+    height: auto;
+    filter: drop-shadow(0 0 5px #00e6e6);
+}
+
+.powered-company {
+    font-weight: 600;
+    color: #00ffff;
+    text-shadow: 0 0 5px #00e6e6;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .footer-globe {
+        font-size: 60px;
+    }
+
+    .footer-title {
+        font-size: 2rem;
+    }
+
+    .footer-icons a {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer {
+        padding: 45px 15px 10px;
+    }
+
+    .footer-title {
+        font-size: 1.7rem;
+    }
+
+    .footer-icons {
+        gap: 15px;
+    }
+
+    .contact-row {
+        flex-direction: column;
+    }
+
+    .contact-icon {
+        margin-bottom: 5px;
+    }
+
+    .footer-powered {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .bellary-logo {
+        width: 28px;
+    }
+}

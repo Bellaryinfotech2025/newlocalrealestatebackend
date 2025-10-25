@@ -1,0 +1,176 @@
+/* ---------------- GENERAL NAVBAR ---------------- */
+.navbar {
+    width: 100%;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------------- CONTAINER ---------------- */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+}
+
+/* ---------------- LOGO ---------------- */
+.logo4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.logo4:hover {
+    transform: scale(1.05);
+}
+
+.globe-icon4 {
+    font-size: 28px;
+    animation: spin 10s linear infinite;
+}
+
+.logo-text4 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* ---------------- HAMBURGER ---------------- */
+.hamburger4 {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 22px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.hamburger4 span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: #fff;
+    border-radius: 2px;
+    transition: all 0.4s ease;
+}
+
+.hamburger4.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger4.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger4.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ---------------- NAV MENU ---------------- */
+.nav-menu4 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-item4 {
+    list-style: none;
+}
+
+.nav-link4 {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-link4:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media screen and (max-width: 992px) {
+    .hamburger4 {
+        display: flex;
+    }
+
+    .nav-menu4 {
+        position: fixed;
+        top: 70px;
+        /* below navbar */
+        right: -300px;
+        /* hidden initially */
+        width: 250px;
+        /* sidebar width */
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(15px);
+        flex-direction: column;
+        gap: 25px;
+        align-items: flex-start;
+        padding: 20px 20px;
+        border-radius: 12px 0 0 12px;
+        transition: right 0.4s ease, opacity 0.4s ease;
+        opacity: 0;
+        z-index: 998;
+    }
+
+    .nav-menu4.active {
+        right: 0;
+        /* slide in */
+        opacity: 1;
+    }
+
+    .nav-link4 {
+        font-size: 18px;
+        width: 100%;
+        text-align: left;
+    }
+}
+
+/* ---------------- OPTIONAL OVERLAY ---------------- */
+.nav-overlay {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease;
+    z-index: 997;
+}
+
+.nav-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
