@@ -15,6 +15,8 @@ public class RealStateRequest {
 
     private double price;
 
+    private String location;
+
     private String features;
 
     private double areaincents;
@@ -22,6 +24,8 @@ public class RealStateRequest {
     private double arealinsqrt;
 
     private String city;
+
+    private double area;
 
 
 

@@ -15,6 +15,9 @@ public class RealStateResponse {
 
     private double price;
 
+
+    private String location;
+
     private String features;
 
     private double areaincents;
@@ -29,4 +32,6 @@ public class RealStateResponse {
 
     private String vedioUrl;
 
+
+    private double area;
 }

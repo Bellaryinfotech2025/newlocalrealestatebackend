@@ -115,6 +115,8 @@ public class RealStateServiceImpl implements RealStateService {
                 .price(request.getPrice())
                 .features(request.getFeatures())
                 .city(request.getCity())
+                .area(request.getArea())
+                .location(request.getLocation())
                 .build();
     }
 
@@ -129,6 +131,8 @@ public class RealStateServiceImpl implements RealStateService {
                 .city(entity.getCity())
                 .imageUrl(entity.getImageUrl())
                 .vedioUrl(entity.getVedioUrl())
+                .area(entity.getArea())
+                .location(entity.getLocation())
                 .build();
     }
 

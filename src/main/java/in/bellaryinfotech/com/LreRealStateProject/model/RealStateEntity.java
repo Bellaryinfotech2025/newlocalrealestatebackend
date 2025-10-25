@@ -17,6 +17,9 @@ public class RealStateEntity {
 
     private String title;
 
+
+    private String location;
+
     @Positive(message="price should be positive")
     private double price;
 
@@ -31,6 +34,8 @@ public class RealStateEntity {
     private String city;
 
 
+
+   private double area;
 
     private String imageUrl;
 
