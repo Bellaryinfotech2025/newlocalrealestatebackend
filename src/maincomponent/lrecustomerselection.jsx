@@ -75,7 +75,7 @@ const Lrecustomerselection = () => {
   const resolveImageUrl = (url) => {
     if (!url) return "/placeholder.jpg";
     if (url.startsWith("http")) return url; // S3 or full URL
-    return `http://localhost:8888${url.startsWith("/") ? "" : "/"}${url}`; // local backend
+    return `http://195.35.45.56:5858${url.startsWith("/") ? "" : "/"}${url}`; // local backend
   };
 
   return (

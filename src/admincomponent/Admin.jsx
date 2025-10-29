@@ -152,7 +152,7 @@ const Admin = () => {
       if (property.video) formData.append("videoFile", property.video);
         console.log(formData)
       const response = await axios.post(
-        "http://localhost:8888/api/realstate/upload",
+        "http://195.35.45.56:5858/api/files/upload",
         formData,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
